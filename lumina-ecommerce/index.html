@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMINA | Illuminate Your Creative Space</title>
+  <!-- Modern Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation Bar -->
+  <header class="app-header">
+    <div class="header-container">
+      <!-- Logo matching screenshot -->
+      <a href="#" class="logo-link" id="logo-btn">
+        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2L29 10V22L16 30L3 22V10L16 2Z" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M16 8L24 13V19L16 24L8 19V13L16 8Z" fill="url(#logo-grad)" opacity="0.8"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="3" y1="2" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#00f0ff"/>
+              <stop offset="0.5" stop-color="#7000ff"/>
+              <stop offset="1" stop-color="#bd34fe"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">LUMINA</span>
+      </a>
+
+      <!-- Navigation tabs -->
+      <nav class="nav-menu" id="header-nav" style="display: none;">
+        <a href="#" class="nav-item active" data-view="home" id="nav-home">Home</a>
+        <a href="#" class="nav-item" data-view="shop" id="nav-shop">Shop</a>
+        <a href="#" class="nav-item" data-view="cart" id="nav-cart">Cart</a>
+        <a href="#" class="nav-item" data-view="orders" id="nav-orders">My Orders</a>
+        <a href="#" class="nav-item" data-view="profile" id="nav-profile">Profile</a>
+      </nav>
+
+      <!-- Action items: Logout, Cart -->
+      <div class="header-actions" id="header-actions" style="display: none;">
+        <div class="user-chip" id="user-logout-btn">
+          <svg class="logout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          <span id="user-display-name">Logout (sharma)</span>
+        </div>
+        
+        <button class="cart-btn" id="cart-toggle-btn" aria-label="View Cart">
+          <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-badge" id="cart-badge-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main class="app-main">
+    <div id="view-container">
+      <!-- Views dynamically injected here -->
+    </div>
+  </main>
+
+  <!-- Sliding Cart Drawer Container -->
+  <div class="cart-drawer-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <!-- Component content injected here -->
+  </aside>
+
+  <!-- AI Chatbot Floating Button & Dialogue Container -->
+  <div class="chatbot-widget" id="chatbot-widget">
+    <!-- Component content injected here -->
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-content">
+      <p>&copy; 2026 LUMINA Technologies. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Entry Scripts -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

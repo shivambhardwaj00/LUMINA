@@ -1,0 +1,20 @@
+{
+  "name": "lumina-ecommerce",
+  "version": "1.0.0",
+  "description": "Premium E-commerce website with a native Node.js and MySQL backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.9.0"
+  },
+  "keywords": [
+    "lumina",
+    "ecommerce",
+    "mysql",
+    "node"
+  ],
+  "author": "",
+  "license": "ISC"
+}
