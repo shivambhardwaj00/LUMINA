@@ -22,7 +22,7 @@ Lumina is an online store for modern tech gadgets. You can browse products, add 
 ## Project Structure
 
 ```
-lumina-ecommerce/
+lumina/
 ├── assets/         Product images
 ├── components/     Reusable parts (cart, chatbot)
 ├── db/             Database files (lumina.sql, users.json)
@@ -40,8 +40,8 @@ You need [Node.js](https://nodejs.org) and [MySQL](https://dev.mysql.com/downloa
 
 1. **Clone the repository**
    ```
-   git clone https://github.com/shivambhardwaj00/lumina-ecommerce.git
-   cd lumina-ecommerce
+   git clone https://github.com/shivambhardwaj00/lumina.git
+   cd lumina
    ```
 2. **Install packages**
    ```
